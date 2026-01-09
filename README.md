@@ -1,5 +1,7 @@
 Personal Introduction
-Name: Suryansh Thakur
+Name: Suryansh Thakur.
+i am 18 years old.
+i am from sirmour.
 
 Field of Interest: Web Development & Creative Design
 
